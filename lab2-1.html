@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <title>Лабораторна робота 3</title>
+    <script src="lab2-1.js"></script>
+</head>
+<body style="font-family: Arial, sans-serif; padding: 20px;">
+    <h2>Лабораторна робота 3: Операції та типи даних</h2>
+    <p>Відкрийте консоль розробника у браузері (клавіша <b>F12</b>, вкладка <b>Console</b>), щоб побачити результати роботи функцій.</p>
+    
+    <script>
+        // Демонстрація роботи функції isInteger
+        console.log("=== Демонстрація функції isInteger ===");
+        console.log("isInteger(1) ->", isInteger(1));       // має вивести true
+        console.log("isInteger(1.5) ->", isInteger(1.5));   // має вивести false
+        console.log("isInteger(-0.5) ->", isInteger(-0.5)); // має вивести false
+
+        console.log("\n=== Демонстрація функції findPrimes ===");
+        // Виклик функції для пошуку простих чисел на інтервалі від 1 до 30
+        findPrimes(1, 30);
+    </script>
+</body>
+</html>
